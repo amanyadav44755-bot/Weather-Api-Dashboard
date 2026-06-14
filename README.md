@@ -140,7 +140,7 @@ Based on AQI levels:
 
 ## 📸 Dashboard Preview
 
-![Weather Dashboard]()
+![Weather Dashboard](https://github.com/amanyadav44755-bot/Weather-Api-Dashboard/blob/main/Weather%20Api%20Dashboard.png)
 
 ---
 
